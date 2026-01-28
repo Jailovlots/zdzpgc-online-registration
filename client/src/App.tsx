@@ -7,6 +7,7 @@ import NotFound from "@/pages/not-found";
 import Home from "@/pages/Home";
 import AuthPage from "@/pages/Auth";
 import StudentDashboard from "@/pages/StudentDashboard";
+import TeacherDashboard from "@/pages/TeacherDashboard";
 import AdminDashboard from "@/pages/AdminDashboard";
 import EnrollmentPage from "@/pages/Enrollment";
 
@@ -21,6 +22,8 @@ function Router() {
       <Route path="/student" component={StudentDashboard} />
       <Route path="/student/grades" component={StudentDashboard} /> {/* Reuse for demo */}
       <Route path="/student/payments" component={StudentDashboard} /> {/* Reuse for demo */}
+      
+      <Route path="/teacher" component={TeacherDashboard} />
       
       <Route path="/admin" component={AdminDashboard} />
       <Route path="/admin/users" component={AdminDashboard} /> {/* Reuse for demo */}
